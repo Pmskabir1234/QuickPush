@@ -21,6 +21,16 @@
         "title": "Upload to GitHub"
       }
     ],
+    "configuration": {
+      "title": "Upload to GitHub (MVP)",
+      "properties": {
+        "uploadToGithub.internalLogging": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable developer-only logging to an Output channel. Never logs secrets."
+        }
+      }
+    },
     "menus": {
       "explorer/context": [
         {
